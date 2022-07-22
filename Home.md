@@ -3,7 +3,7 @@
 <table>
    <tr>
        <td><img src="https://github.com/tanvir18009/CardiacRecorder_007_009/blob/master/oishy.jpg" height="200" width="200"></td>
-       <td><img src="https://github.com/tanvir18009/CardiacRecorder_007_009/blob/master/tanvir.jpg" height="200" width="200"></td>
+       <td><img src="https://www.facebook.com/photo.php?fbid=2945145025804476&set=pb.100009270210326.-2207520000..&type=3" height="200" width="200"></td>
 
    </tr>
    <tr>
